@@ -1,7 +1,7 @@
 --[[
     ITMEANS RECHAT - ULTIMATE FINAL + AI SYSTEM (SINGLE KEY) + HELP TAB + EXTENDED AURAS
     Firebase: itmeans-chat-4df62-default-rtdb.asia-southeast1.firebasedatabase.app
-    Creator: XxalxX (itmeans0011)
+    Creator: kartikkagulaam1 (kartikkagulaam1)
 ]]
 
 local CoreGui = game:GetService("CoreGui")
@@ -25,13 +25,13 @@ local SOUND_MESSAGE = "rbxasset://sounds/electronicpingshort.wav"
 -- ==================== AI CONFIG ====================
 local GEMINI_MODEL   = "gemini-2.0-flash-lite"
 local GEMINI_API_KEY = "YAHAN_APNI_KEY_DAAL"
-local AI_NAME          = "XxalxX's AI"
-local AI_DISPLAY       = "XxalxX AI"
-local AI_CREATOR       = "itmeans0011"
+local AI_NAME          = "kartik AI"
+local AI_DISPLAY       = "kartikkagulaam1 AI"
+local AI_CREATOR       = "kartikkagulaam1"
 local AI_COOLDOWN      = 5
 local AI_HISTORY_LIMIT = 3
 local AI_PFP           = "🤖"
-local AI_SPY_TARGET    = "itmeans0011"
+local AI_SPY_TARGET    = "kartikkagulaam1"
 local aiLastUsed = {}
 local aiHistory  = {}
 -- =====================================================
@@ -61,17 +61,17 @@ local FirebaseFollowsURL = "https://itmeans-chat-4df62-default-rtdb.asia-southea
 local FirebasePrivateURL = "https://itmeans-chat-4df62-default-rtdb.asia-southeast1.firebasedatabase.app/PrivateMessages_" .. CurrentServerId .. ".json"
 
 local Creators = {
-    ["itmeans0011"] = true,
-    ["ArynX_Xhehe"] = true,
+    ["kartikkagulaam1"] = true,
+    ["ellyella3"] = true,
     [11017676057] = true,
 }
 local Admins = {}
 local Vips = {
-    ["AaravGamer9586"] = true,
-    ["Vedantplays122"] = true,
+    [""] = true,
+    [""] = true,
 }
 local Daddys = {
-    ["diva_bobagirl"] = true,
+    [""] = true,
 }
 
 local RGBRanks = {}
