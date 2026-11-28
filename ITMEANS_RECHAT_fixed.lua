@@ -24,7 +24,7 @@ local SOUND_MESSAGE = "rbxasset://sounds/electronicpingshort.wav"
 
 -- ==================== AI CONFIG ====================
 local GEMINI_MODEL   = "gemini-2.0-flash-lite"
-local GEMINI_API_KEY = "" -- Keep empty in client code; configure a secure server-side Gemini proxy instead.
+local GEMINI_API_KEY = "AQ.Ab8RN6Ixb5tCSi6vTqfTjIjq176rBRVA6nSMu72Ltbs"
 local AI_NAME          = "kartik AI"
 local AI_DISPLAY       = "kartik AI"
 local AI_CREATOR       = "kartikkagulaam1"
